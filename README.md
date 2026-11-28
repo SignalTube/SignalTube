@@ -43,6 +43,7 @@ Get-FileHash .\SignalTube_Setup_2.5.0.exe -Algorithm SHA256
 
 1. **Đăng ký tài khoản miễn phí (Free)**: tại màn hình đăng nhập, bấm **Đăng ký tài khoản Free (Email OTP)** → nhập tên đăng nhập, email nhận mã OTP → nhập mã 6 số và mật khẩu (tối thiểu 12 ký tự).
 2. **Nâng cấp lên Premium (Pro)**: bấm nút **Nâng cấp Premium** ở góc trên bên phải → nhập mã giảm giá / giftcode (nếu có) → chọn gói (**1 tháng / 3 tháng / 6 tháng / 1 năm**) → quét mã **VietQR** đúng số tiền và nội dung chuyển khoản → hệ thống tự động nâng cấp sau 3–10 giây.
+3. 🎁 Dùng thử Pro 7 ngày với mã TRIAL7D: mở app → ⚡ Nâng cấp Premium → nhập TRIAL7D vào ô Mã giảm giá → Áp dụng (0đ) → Kích hoạt là lên Pro ngay.
 
 ## Tài liệu
 
