@@ -7,6 +7,7 @@
 | File | Mô tả |
 |---|---|
 | `SignalTube_Setup_2.5.0.exe` | Bộ cài đặt chính thức |
+| `SignalTube_Setup_2.5.0.zip` | Bản nén gồm bộ cài + file checksum + 4 PDF hướng dẫn |
 | `SignalTube_Setup_2.5.0.sha256` | Mã kiểm tra SHA-256 |
 
 **SHA-256 của file cài đặt:**
@@ -21,7 +22,7 @@ Get-FileHash .\SignalTube_Setup_2.5.0.exe -Algorithm SHA256
 
 ## Cài đặt
 
-1. Chạy `SignalTube_Setup_2.5.0.exe` và làm theo hướng dẫn. (Không có file .zip — bộ cài là file .exe trực tiếp, đúng như tài liệu hướng dẫn nhanh ghi: "Run SignalTube_Setup_2.5.0.exe".)
+1. Tải `SignalTube_Setup_2.5.0.exe` và chạy trực tiếp, hoặc tải `SignalTube_Setup_2.5.0.zip`, giải nén rồi chạy file .exe bên trong. (Bản .exe chưa gắn chữ ký số thương mại nên một số máy có thể báo file nguy hiểm — tải bản .zip là một lựa chọn thay thế.)
 2. **Nếu Windows / Edge hiện cảnh báo SmartScreen** (*"isn't commonly downloaded"* hoặc *"Windows protected your PC"*): đây là cảnh báo mặc định với phần mềm mới phát hành chưa gắn chữ ký số thương mại.
    - Trên Edge: bấm dấu **`...`** → **Keep** → **Show more** → **Keep anyway**.
    - Khi mở file cài đặt: bấm **More info** → **Run anyway**.
